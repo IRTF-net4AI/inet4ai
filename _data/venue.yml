@@ -1,7 +1,6 @@
-#address: |
-#  The main conference will happen in the LT-B.
-#  The workshop will take place in room 2465, HKUST Campus, Hong-Kong
-#  China
+address: |
+  The ACM CoNEXt'26 conference will happen in the <a href="https://www.jaarbeurs.nl/en/">Jaarbeurs Convention Centre</a> in Utrecht, Netherland.
+  The workshop will take place in Break Out Room 2.
   
 #directions: >
 #   Google Maps Location: <a href="TBD">TBD</a>
@@ -17,4 +16,4 @@
 
 # campus-picture: ./assets/images/hkust.jpg
 # campus-direction: ./assets/images/campus.png
-# direction: ./assets/images/Workshop-location.png
+direction: ./assets/images/Workshop-location.png
