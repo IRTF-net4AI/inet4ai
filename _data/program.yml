@@ -104,7 +104,7 @@ schedule:
       # paper: TBC
   - startTime: "15:30"
     endTime: "15:45"
-    title: "Lunch break"
+    title: "Coffee break"
     type: "service"
   - startTime: "15:45"
     endTime: "16:45"
