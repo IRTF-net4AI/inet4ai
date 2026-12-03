@@ -87,12 +87,18 @@ schedule:
     title: "Invited talk"
     type: "presentation"
     events:
-    - title: TBC
-      speaker: TBC
-      # abstract: TBC
+    - title: Agentic AI Standards in the IETF
+      speaker: Suresh Krishnan (Cisco, IAB)
+      abstract: Agentic AI is evolving rapidly - and a new set of standards is being created. 
+      From formal efforts in organizations like the IETF, TM Forum, and 3GPP to emerging open-source initiatives in the Linux Foundation (AAIF, A2A, AGNTCY, and more), a new ecosystem of specifications is taking shape to define how autonomous AI agents interoperate, communicate, and scale. 
+      This presentation will provides a clear, practical overview of the key standardization efforts shaping Agentic AI, wiyh a focus on IETF's efforts. 
       # slides: TBC
       # paper: TBC
-      # bio: TBC
+      bio: Suresh Krishnan works as a Distinguished Engineer (Strategy, Incubation and Applications) at Cisco. 
+      He has a Bachelor's degree in Electrical Engineering from the University of Madras in India and a Masters degree in Electrical Engineering from Concordia University in Canada. 
+      He has chaired the dna, intarea, softwire and the shmoo working groups in the IETF, the mobopts research group in the IRTF and has authored more than 40 RFCs across multiple IETF areas. 
+      He is a member of the Internet Architecture Board. He currently serves as a chair for the aipref(WIT) and bpf(INT) working groups. 
+      He has served as IETF Internet Area Director from 2016-2020.
   - startTime: "15:30"
     endTime: "15:45"
     title: "Coffee break"
