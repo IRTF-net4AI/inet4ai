@@ -10,20 +10,9 @@ schedule:
 - date: "2025-12-07"
   dateReadable: "December 7th"
   timeslots:
-  - startTime: "9:00"
-    endTime: "9:10"
+  - startTime: "9:30"
+    endTime: "9:55"
     title: "Open remarks"
-  - startTime: "09:10"
-    endTime: "09:55"
-    title: "Invited talk"
-    type: "presentation"
-    events:
-    - title: TBC
-      speaker: TBC
-      # abstract: TBC
-      # slides: TBC
-      # paper: TBC
-      # bio: TBC
   - startTime: "09:55"
     endTime: "10:30"
     title: "Net4AI paper"
@@ -42,8 +31,8 @@ schedule:
     endTime: "11:20"
     title: "Net4AI paper"
     events:
-    - title: "STEAC: Scalable Traffic Engineering for AI Clusters"
-      authors: "X. Lu, G. Li, S. Wang, Y. Zhang"
+    - title: "In-Network Intrusion Detection with Privacy-Preserving Federated Learning for Multi-Domain SDN Networks"
+      authors: "A. Khedda, M. Alshawki, P. Ligeti, P. Vörös"
       speaker: ""
       # abstract: "TBC"
       # slides: TBC
@@ -51,9 +40,10 @@ schedule:
   - startTime: "11:20"
     endTime: "11:55"
     title: "Net4AI paper"
+    title: "Net4AI paper"
     events:
-    - title: "A Performance Analysis in Shared DCTCP and Ultra Ethernet Datacenter Networks"
-      authors: "T. Rahmani, D. De Sensi, S. Pontarelli"
+    - title: "STEAC: Scalable Traffic Engineering for AI Clusters"
+      authors: "X. Lu, G. Li, S. Wang, Y. Zhang"
       speaker: ""
       # abstract: "TBC"
       # slides: TBC
@@ -62,8 +52,8 @@ schedule:
     endTime: "12:30"
     title: "Net4AI paper"
     events:
-    - title: "Network-Aware Edge–Cloud Placement for Low-Latency AI Inference under Heterogeneous Network Conditions"
-      authors: "K. Singh, A. Singh"
+    - title: "A Performance Analysis in Shared DCTCP and Ultra Ethernet Datacenter Networks"
+      authors: "T. Rahmani, D. De Sensi, S. Pontarelli"
       speaker: ""
       # abstract: "TBC"
       # slides: TBC
@@ -76,8 +66,8 @@ schedule:
     endTime: "14:20"
     title: "Net4AI paper"
     events:
-    - title: "In-Network Intrusion Detection with Privacy-Preserving Federated Learning for Multi-Domain SDN Networks"
-      authors: "A. Khedda, M. Alshawki, P. Ligeti, P. Vörös"
+    - title: "OptiTrainSim: Multi-Job Distributed AI Training over Reconfigurable Optical Datacenters"
+      authors: "M. Nikhil, S. Mandal, S. Sharma"
       speaker: ""
       # abstract: "TBC"
       # slides: TBC
@@ -86,22 +76,23 @@ schedule:
     endTime: "14:55"
     title: "Net4AI paper"
     events:
-    - title: "OptiTrainSim: Multi-Job Distributed AI Training over Reconfigurable Optical Datacenters"
-      authors: "M. Nikhil, S. Mandal, S. Sharma"
-      speaker: ""
-      # abstract: "TBC"
-      # slides: TBC
-      # paper: TBC
-  - startTime: "14:55"
-    endTime: "15:30"
-    title: "Net4AI paper"
-    events:
     - title: "An Experimental Testbed for Joint CCL Re-optimization and WAN Re-routing in Cross-Datacenter Training"
       authors: "H. Chen, H. Zhou, M. Ferrero, L. Cui, Q. Zhang, J. Xiong, P. Medagliani, T. Pham, M. Ibrahimi, F. Musumeci, M. Tornatore"
       speaker: ""
       # abstract: "TBC"
       # slides: TBC
       # paper: TBC
+  - startTime: "14:55"
+    endTime: "15:30"
+    title: "Invited talk"
+    type: "presentation"
+    events:
+    - title: TBC
+      speaker: TBC
+      # abstract: TBC
+      # slides: TBC
+      # paper: TBC
+      # bio: TBC
   - startTime: "15:30"
     endTime: "15:45"
     title: "Coffee break"
