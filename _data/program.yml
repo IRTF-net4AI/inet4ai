@@ -79,7 +79,7 @@ schedule:
     - title: "An Experimental Testbed for Joint CCL Re-optimization and WAN Re-routing in Cross-Datacenter Training"
       authors: "H. Chen, H. Zhou, M. Ferrero, L. Cui, Q. Zhang, J. Xiong, P. Medagliani, T. Pham, M. Ibrahimi, F. Musumeci, M. Tornatore"
       speaker: ""
-      # abstract: "TBC"
+      abstract: "Cross-datacenter training relies on collective communication over wide-area networks (WANs) with time-varying available capacity. We present a testbed combining real GPU training with a programmable multipath WAN to evaluate fast WAN re-routing and slow collective communication library (CCL) schedule re-optimization. It maps communication channels to RoCEv2 forwarding rules and uses an activation interlock to coordinate schedule activation across GPU ranks with WAN-path changes. In the 120-step experiment, Baseline and Fast start with a SCALE-CCL-derived All-Gather (AG) schedule; Slow and Fast+Slow start with traffic-aware one-hop (TA-1hop) schedules and enable online updates. Fast+Slow has the lowest observed mean AG latency, 34.7% below Baseline, with lower congestion-feedback counts. Initial schedule differences prevent isolating the benefit of online updates. Separate experiments compare fixed schedules and examine payload and RTT sensitivity. Installation time is measured separately; the AG reductions do not account for complete reconfiguration costs."
       # slides: TBC
       # paper: TBC
   - startTime: "14:55"
