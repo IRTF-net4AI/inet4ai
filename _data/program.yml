@@ -1,10 +1,10 @@
-#online:
-#  live: true
-#  record: false
-#  url: TBD
+online:
+  live: true
+  record: false
+  url: https://hs-emden-leer-de.zoom-x.de/j/68620534906?pwd=creXKhvRRPlk2jinCpyNvOcWOkyj4G.1
 
-#notes:
-#  url: TBD / https://hackmd.io/oDJDnLFQR8-SJMhaMHU5dQ?both
+notes:
+  url: https://hackmd.io/oDJDnLFQR8-SJMhaMHU5dQ?both
 
 schedule:
 - date: "2025-12-07"
